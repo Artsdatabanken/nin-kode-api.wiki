@@ -67,5 +67,5 @@ Regler for oppretting av kortkoder
 | [5] = NO**, RA | - | NO-GA-S | [5]-[8]-[9] | [5 kat]-[8 Varkode 2]-[9 Art] |
 
 
-(*)  - Variabler som ikke angir en artsspesifikk egenskap
+(*)  - Variabler som ikke angir en artsspesifikk egenskap  
 (**) - Variabler angir en artsspesifikk egenskap; S i kodeledd 10 angir artsnavn
