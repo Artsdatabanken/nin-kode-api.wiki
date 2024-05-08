@@ -1,1 +1,1 @@
-Welcome to the nin-kode-api wiki!
+# NiN3 kodeapi
