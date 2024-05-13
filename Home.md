@@ -118,4 +118,5 @@ Regler for oppretting av kortkoder
 (*)  - Variabler som ikke angir en artsspesifikk egenskap  
 (**) - Variabler angir en artsspesifikk egenskap; S i kodeledd 10 angir artsnavn
 
-
+## [Dataløype](https://github.com/Artsdatabanken/nin-kode-api/wiki/Datal%C3%B8ype)
+Beskrivelse om dataløype kommer her...
