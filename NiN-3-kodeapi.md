@@ -5,14 +5,23 @@
 | https://nin-kode-api.artsdatabanken.no | Production | master
 
 ### "csvbuilder"  
-Repo : https://github.com/Artsdatabanken/nin3kodeapi_csvbuilder
+Repo : https://github.com/Artsdatabanken/nin3kodeapi_csvbuilder  
 Jupyter : https://notebooks.test.artsdatabanken.no/lab/tree/nin3kodeapi_csvbuilder
 
-
-- XX
 - Nevn filshare for orginal-filer til modeller
 ## Teknologi
-- XX
+Løsningen består av 2 prosjekter, nin-kode-api og "csvbuilder".   
+"Csvbuilder" tar master regneark som input, tilpasser data fra regneark og deler dem opp i csv-filer.
+I tillegg bygges rapportfilen som er en excel-versjon av databasen (mer om dette under kap. "Dataløype")  
+CSV filene importeres og brukes til å bygge databasen i .NET prosjektet, nin-kode-api. (Mer om dette under kap. "Dataløype")
+### nin-kode-api
+* NiN3.Console - import av csv-filer og omforming til sqlite-database
+* NinKode.WebApi - .net core 8 web api med ef core 8 som ORM
+### csvbuilder
+* Python 3.11+ ( [Pandas](https://pypi.org/project/pandas/ ) (for datawrangling))
+#### Jupyter
+* Webbasert "computing interface" for å jobbe med dataanalyse og datamanipulering i python/pandas. 
+* Tilgjengelig som extension i visual code, samt en instans på intranett (se kap. "URL-er")
 
 ## Datamodell
 
