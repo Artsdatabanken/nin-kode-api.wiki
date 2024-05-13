@@ -1,3 +1,19 @@
+## URL-er
+| Url | .NET miljø | Branch
+| :------------- | :------------- | :------------- |
+| https://nin-kode-api.test.artsdatabanken.no | Staging | staging
+| https://nin-kode-api.artsdatabanken.no | Production | master
+
+### "csvbuilder"  
+Repo : https://github.com/Artsdatabanken/nin3kodeapi_csvbuilder
+Jupyter : https://notebooks.test.artsdatabanken.no/lab/tree/nin3kodeapi_csvbuilder
+
+
+- XX
+- Nevn filshare for orginal-filer til modeller
+## Teknologi
+- XX
+
 ## Datamodell
 
 Datamodellen er delt inn i 2 diagrammer en for type-klasser og en for variabel-klasser:
