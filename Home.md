@@ -9,7 +9,9 @@
 Repo : https://github.com/Artsdatabanken/nin3kodeapi_csvbuilder  
 Jupyter : https://notebooks.test.artsdatabanken.no/lab/tree/nin3kodeapi_csvbuilder
 
-- Nevn filshare for orginal-filer til modeller
+### Modeller og skisser
+Orginalfiler for modeller og skisser ligger under T:\alle\nin3kodeapi\diagrammer_skisser
+
 ## Teknologi
 Løsningen består av 2 prosjekter, nin-kode-api og "csvbuilder".   
 "Csvbuilder" tar master regneark som input, tilpasser data fra regneark og deler dem opp i csv-filer.
@@ -43,7 +45,8 @@ Konverteringer:
 - Typeklasser: Hovedtypegruppe, hovedtype og grunntype har en løst knyttet relasjon til konverteringer via Kode og Klasse(Enum)
 - Variabelklasser: Variabelnavn og trinn har en løst knyttet relasjon til konverteringer via Kode og Klasse(enum)
 
-## Forklaring til master regneark
+## Master regneark
+Forklaring til master regneark
 
 ### Type fanen
 | Kolonnenavn nummer     | Logisk navn                  | Kommentar                                                                 |
