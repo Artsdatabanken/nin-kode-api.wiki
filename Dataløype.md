@@ -21,6 +21,25 @@ e) :
 * Kjøre kommandoen "wipe" for å opprette DB på ny med nye data.
   (Det er foreløpig ikke implementert støtte for å legge en høyere versjon på den forrige)
 * Kjør deretter kommandoen "makeDB" for å bygge ny databasefil.
-* 
+* ...
+
+f) : 
+...
+
+g) : 
+...
+
+h) : 
+...
+
+i) : 
+...
+
+j) : 
+...
+
+k) : 
+...
+
 
   
