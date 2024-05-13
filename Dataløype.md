@@ -4,9 +4,23 @@
 <a href="https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/075d2b5e-6ece-4029-8d18-edf10315df8c" target="_blank">:mag: Større bilde</a>  
 
 #### Forklaring
-a):   
-Nytt master regneark hentet fra fellesområde på teams.( <a href="https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/6de15d95-2a50-4338-b7e1-e772a47d146c" target="_blank">Bilde</a> ) 
-CSV_produksjon/inn_data/endringslogg.csv oppdateres med relevante endringer.  
-b):
-... 
+a) :   
+* Nytt master regneark hentet fra fellesområde på teams.( <a href="https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/6de15d95-2a50-4338-b7e1-e772a47d146c" target="_blank">Bilde</a> ) 
+* Dokumentet _CSV_produksjon/inn_data/endringslogg.csv_ oppdateres med relevante endringer.  
+
+b) :
+* Notebook nin3csv.ipynb kjøres for å produsere nytt sett med csv-filer.
+* Forrige sett med csv-filer blir zippet ned og flyttes til mappen _CSV_produksjon/archive_
+
+c - d) : 
+* csv-filene kopieres manuelt over til .net prosjektet 
+(<a href="https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/c46d7721-9352-4eef-984c-02b0d1c8d1be">Bilde</a>)
+
+e) :
+* I Visual studio, start konsollapplikasjonen, NiN3.Console. 
+* Kjøre kommandoen "wipe" for å opprette DB på ny med nye data.
+  (Det er foreløpig ikke implementert støtte for å legge en høyere versjon på den forrige)
+* Kjør deretter kommandoen "makeDB" for å bygge ny databasefil.
+* 
+
   
