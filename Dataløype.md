@@ -1,0 +1,4 @@
+## Dataløype
+- Skisse
+
+- Forklaring
