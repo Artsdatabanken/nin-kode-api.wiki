@@ -1,6 +1,6 @@
-# Forklaring til master regneark
+## Forklaring til master regneark
 
-## Type fanen
+### Type fanen
 | Kolonnenavn nummer     | Logisk navn                  | Kommentar                                                                 |
 |------------------------|-----------------------------|----------------------------------------------------------------------------|
 | 0 Dom, 1 Ver           | Domene og Versjon            | NiN-3.0                                                                   |
@@ -17,7 +17,7 @@
 
 (Kilde: Rune Halvorsen, NHM)
 
-## Variabel fanen
+### Variabel fanen
 | Kodeledd nummer        | Kodeledd forklaring          | Kolonnenavn nummer | Logisk navn | Kommentar/eksempel |
 |------------------------|-----------------------------|-------------------|-------------|-------------------|
 | 0                      | System                       | 0 Dom             | -           | NiN               |
@@ -35,10 +35,10 @@
 
 (Kilde: Rune Halvorsen, NHM)
 
-## "Kortkodeformler"
+### "Kortkodeformler"
 Regler for oppretting av kortkoder
 
-### Type klasser
+#### Type klasser
 | Typesystem/ egenskapskategori | Generaliseringsnivå | Eksempel | Formel, NiN3SD1 | Formel, nytt masterark |
 |-------------------------------|---------------------|----------|-----------------|------------------------|
 | [4] = LV Landformvariasjon    | Hovedtypegruppe     | FL-A     | [5]-[7]         | [5 kat2]-[7 HTG]       |
@@ -60,7 +60,7 @@ Regler for oppretting av kortkoder
 
 (Kilde: Rune Halvorsen, NHM)
 
-### Variabel-klasser
+#### Variabel-klasser
 | Typesystem/ egenskapskategori | Generaliseringsnivå | Eksempel | Formel, NiN3SD1 | Formel, nytt masterark |
 |-------------------------------|---------------------|----------|-----------------|------------------------|
 | [5] = LO, NO*, RM, LM. KM, TF, RS, MD, MO, SA, AD, VS | - | LO-BH | [5]-[8] | [5 kat]-[8 Varkode 2] |
