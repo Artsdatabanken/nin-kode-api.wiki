@@ -28,7 +28,9 @@ f) :
 ...
 
 g) : 
-...
+* Med NiN3.Console kjør kommandoen _"copy"_ 
+* (Ny databasefil kopieres over til web-prosjektet (<a href="https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/8dfe8a96-ef08-40fc-a1ad-bf0f17771b0c" target="_blank">Bilde</a>))
+
 
 h) : 
 ...
