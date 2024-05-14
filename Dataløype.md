@@ -17,11 +17,12 @@ c - d) :
 (<a href="https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/c46d7721-9352-4eef-984c-02b0d1c8d1be">Bilde</a>)
 
 e) :
-* I Visual studio, start konsollapplikasjonen, NiN3.Console. 
+* I Visual studio, kjør testene i prosjektet NiN3.Tests og undersøk evt. tester som feiler.
+* Etter at tester ser ok ut, start konsollapplikasjonen, NiN3.Console. 
 * Kjøre kommandoen "wipe" for å opprette DB på ny med nye data.
   (Det er foreløpig ikke implementert støtte for å legge en høyere versjon på den forrige)
 * Kjør deretter kommandoen "makeDB" for å bygge ny databasefil.
-* ...
+* Det vil bli opprettet en midlertidig database-fil på stien _C:\temp\nin3kodeapi.db_
 
 f) : 
 ...
