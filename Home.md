@@ -49,6 +49,8 @@ Datamodellen er delt inn i 2 diagrammer en for type-klasser og en for variabel-k
 Konverteringer:
 - Typeklasser: Hovedtypegruppe, hovedtype og grunntype har en løst knyttet relasjon til konverteringer via Kode og Klasse(Enum)
 - Variabelklasser: Variabelnavn og trinn har en løst knyttet relasjon til konverteringer via Kode og Klasse(enum)
+## API
+- Oversikt på hvilke nivå som hentes på de ulike endepunktene: _T:\alle\nin3kodeapi\NiN3API endpoint loadstatus of sublevels.xlsx_
 
 ## Master regneark
 Forklaring til master regneark
