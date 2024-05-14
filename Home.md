@@ -25,7 +25,7 @@ CSV filene importeres og brukes til å bygge databasen i .NET prosjektet, nin-ko
 * NinKode.WebApi - .net core 8 web api med ef core 8 som ORM
 ### csvbuilder
 * Python 3.11+ ( [Pandas](https://pypi.org/project/pandas/ ) (for datawrangling))
-#### Jupyter
+#### Jupyter (alternativt/test)
 * Webbasert "computing interface" for å jobbe med dataanalyse og datamanipulering i python/pandas. 
 * Tilgjengelig som extension i visual code, samt en instans på intranett (se kap. "URL-er")
 
