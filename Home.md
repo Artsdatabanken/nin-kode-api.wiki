@@ -5,6 +5,10 @@
 | https://nin-kode-api.test.artsdatabanken.no | Staging | staging
 | https://nin-kode-api.artsdatabanken.no | Production | master
 
+## Bygg / deploy
+nin-kode-api benytter azure devops for bygg og deploy ved push/PR til staging og master branch
+Status på bygg
+
 ### "csvbuilder"  
 Repo : https://github.com/Artsdatabanken/nin3kodeapi_csvbuilder  
 Jupyter : https://notebooks.test.artsdatabanken.no/lab/tree/nin3kodeapi_csvbuilder
