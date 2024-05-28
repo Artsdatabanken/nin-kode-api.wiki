@@ -8,15 +8,19 @@
 ## Bygg / deploy
 nin-kode-api benytter azure devops for bygg og deploy ved push/PR til staging og master branch  
 Status på bygg : [https://dev.azure.com/artsdatabanken/nin-kode-api/_build](https://dev.azure.com/artsdatabanken/nin-kode-api/_build)
+### Feilsøking/logger i azure:
+Log stream for Staging: [adb-test-ninkapi-as](https://portal.azure.com/#@artsdatabanken.no/resource/subscriptions/2e1858b1-de46-4865-a290-c1d54976a10f/resourceGroups/adb-test-ninkapi-rg/providers/Microsoft.Web/sites/adb-test-ninkapi-as/logStream-quickstart)  
+([bilde](https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/ef98ba15-7ecd-4c1a-923e-177a62027f45))  
+Log stream from Produksjon: ...
 
-### "csvbuilder"  
+## "csvbuilder"  
 Repo : https://github.com/Artsdatabanken/nin3kodeapi_csvbuilder  
 Jupyter : https://notebooks.test.artsdatabanken.no/lab/tree/nin3kodeapi_csvbuilder
 
-### Taskboard
+## Taskboard
 https://github.com/Artsdatabanken/nin-kode-api/projects/3
 
-### Modeller og skisser
+## Modeller og skisser
 Orginalfiler for modeller og skisser ligger under T:\alle\nin3kodeapi\diagrammer_skisser
 
 ## Teknologi
