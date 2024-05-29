@@ -141,7 +141,7 @@ Regler for oppretting av kortkoder
 
 #### Forklaring
 a) :   
-* Nytt master regneark hentet fra fellesområde på teams.( <a href="https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/6de15d95-2a50-4338-b7e1-e772a47d146c" target="_blank">Bilde</a> ) 
+* Nytt master regneark hentet fra fellesområde på teams.( <a href="https://github.com/Artsdatabanken/nin-kode-api/assets/5111069/ba8f60ff-d9cd-4fc0-9556-76c79706e1ef" target="_blank">Bilde</a> )    
 * Dokumentet _CSV_produksjon/inn_data/endringslogg.csv_ oppdateres med relevante endringer.  
 
 b) :
