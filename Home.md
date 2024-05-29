@@ -18,7 +18,8 @@ Repo : https://github.com/Artsdatabanken/nin3kodeapi_csvbuilder
 Jupyter : https://notebooks.test.artsdatabanken.no/lab/tree/nin3kodeapi_csvbuilder
 
 ## Taskboard
-https://github.com/Artsdatabanken/nin-kode-api/projects/3
+https://github.com/Artsdatabanken/nin-kode-api/projects/3  
+Er benyttet som taskboard for begge repo (_nin3kodeapi_csvbuilder_ & _nin-kode-api_)
 
 ## Modeller og skisser
 Orginalfiler for modeller og skisser ligger under T:\alle\nin3kodeapi\diagrammer_skisser
