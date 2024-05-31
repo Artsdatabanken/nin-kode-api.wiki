@@ -5,6 +5,10 @@
 | https://nin-kode-api.test.artsdatabanken.no | Staging | staging
 | https://nin-kode-api.artsdatabanken.no | Production | master
 
+### NiN hjemmeside
+Test : [https://naturinorge.test.artsdatabanken.no/](https://naturinorge.test.artsdatabanken.no/)   
+Prod : [https://naturinorge.artsdatabanken.no/](https://naturinorge.artsdatabanken.no/)
+
 ## Bygg / deploy
 nin-kode-api benytter azure devops for bygg og deploy ved push/PR til staging og master branch  
 Status på bygg : [https://dev.azure.com/artsdatabanken/nin-kode-api/_build](https://dev.azure.com/artsdatabanken/nin-kode-api/_build)
